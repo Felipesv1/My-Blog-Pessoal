@@ -1,0 +1,17 @@
+{
+  "name": "Felipe Pereira — Desenvolvedor Full-Stack",
+  "short_name": "Felipe Pereira",
+  "description": "Portfólio cinematográfico de Felipe Pereira — Desenvolvedor Full-Stack.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07060B",
+  "theme_color": "#07060B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

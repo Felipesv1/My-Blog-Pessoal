@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Felipe Pereira — Desenvolvedor Full-Stack | Portfólio Cinematográfico</title>
+    <meta
+      name="description"
+      content="Portfólio de Felipe Pereira, desenvolvedor Full-Stack formado pelo Vai na Web e estudante da Escola 42 | Rio. Projetos em React, TypeScript, JavaScript e C."
+    />
+    <meta name="theme-color" content="#07060B" />
+    <meta name="author" content="Felipe Pereira" />
+    <link rel="canonical" href="https://my-blog-pessoal.vercel.app/" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://my-blog-pessoal.vercel.app/" />
+    <meta
+      property="og:title"
+      content="Felipe Pereira — Desenvolvedor Full-Stack"
+    />
+    <meta
+      property="og:description"
+      content="Construo experiências cinematográficas e ultrarrápidas para a web. React, TypeScript, JavaScript e C (Escola 42 | Rio)."
+    />
+    <meta
+      property="og:image"
+      content="https://my-blog-pessoal.vercel.app/images/felipe-760.webp"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Felipe Pereira — Desenvolvedor Full-Stack"
+    />
+    <meta
+      name="twitter:description"
+      content="Portfólio oficial de Felipe Pereira — React, TypeScript, JavaScript e C."
+    />
+
+    <!-- Icons & PWA -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- LCP Hero Portrait Preload -->
+    <link
+      rel="preload"
+      as="image"
+      href="/images/felipe-480.webp"
+      imagesrcset="/images/felipe-480.webp 480w, /images/felipe-760.webp 760w"
+      imagesizes="(max-width: 768px) 260px, 420px"
+      fetchpriority="high"
+    />
+
+    <!-- Structured Data (Person + WebSite) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Felipe Pereira",
+        "jobTitle": "Full-Stack Developer",
+        "url": "https://my-blog-pessoal.vercel.app/",
+        "image": "https://my-blog-pessoal.vercel.app/images/felipe-760.webp",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rio de Janeiro",
+          "addressRegion": "RJ",
+          "addressCountry": "BR"
+        },
+        "alumniOf": [
+          { "@type": "EducationalOrganization", "name": "Vai na Web" },
+          { "@type": "EducationalOrganization", "name": "Escola 42 Rio" }
+        ],
+        "sameAs": [
+          "https://github.com/Felipesv1",
+          "https://www.linkedin.com/in/felipereira0/",
+          "https://instagram.com/flipebg7"
+        ],
+        "knowsAbout": ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "C"]
+      }
+    </script>
+
+    <!-- Instant Theme Bootstrap (prevents flash without layout shift) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("fp-theme");
+          var theme = saved === "light" || saved === "dark" ? saved : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "light" ? "#FAF8F5" : "#07060B");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>Ative o JavaScript para interagir com os filtros e alternar tema/idioma.</noscript>
+    <div id="root"><!--app-html--></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

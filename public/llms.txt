@@ -1,0 +1,16 @@
+# Felipe Pereira — Full-Stack Developer
+
+> Portfólio oficial de Felipe Pereira, desenvolvedor Full-Stack do Complexo da Maré, Bonsucesso, Rio de Janeiro (RJ). Formado pelo programa Vai na Web e estudante da Escola 42 | Rio.
+
+## Páginas Principais
+- [Home](https://my-blog-pessoal.vercel.app/): Apresentação cinematográfica, stack técnica, projetos em destaque e redes.
+- [Sobre Mim](https://my-blog-pessoal.vercel.app/about): Trajetória desde março de 2022, Vai na Web, Escola 42 | Rio, música (contrabaixo), esportes e xadrez.
+- [Portfólio](https://my-blog-pessoal.vercel.app/portfolio): Galeria completa com 22 projetos reais em React, TypeScript, JavaScript, HTML5 e CSS3.
+
+## Tecnologias
+- HTML5, CSS3, JavaScript, TypeScript, React, C
+
+## Links Oficiais
+- GitHub: https://github.com/Felipesv1
+- LinkedIn: https://www.linkedin.com/in/felipereira0/
+- Instagram: https://instagram.com/flipebg7
