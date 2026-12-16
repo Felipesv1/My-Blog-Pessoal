@@ -10,27 +10,27 @@ const routes = [
   {
     url: "/",
     outFile: path.join(buildDir, "index.html"),
-    title: "Felipe Pereira — Desenvolvedor Full-Stack | Portfólio Cinematográfico",
+    title: "Felipe Pereira — Full-Stack, IA Aplicada & Automação | PLT @Globo",
     description:
-      "Portfólio de Felipe Pereira, desenvolvedor Full-Stack formado pelo Vai na Web e estudante da Escola 42 | Rio. Projetos em React, TypeScript, JavaScript e C.",
+      "Portfólio de Felipe Pereira — Desenvolvedor Full-Stack focado em IA Generativa, Automação, React, Next.js, TypeScript, Power Platform e C/C++. Estagiário de PLT na Globo, 42 | Rio e UNISUAM.",
     canonical: "https://my-blog-pessoal.vercel.app/",
     preloadHero: true,
   },
   {
     url: "/about",
     outFile: path.join(buildDir, "about", "index.html"),
-    title: "Sobre Mim — Felipe Pereira | Desenvolvedor Full-Stack",
+    title: "Sobre Mim — Felipe Pereira | PLT @Globo, 42 Rio & UNISUAM",
     description:
-      "Conheça a trajetória de Felipe Pereira: do Complexo da Maré (RJ) ao Vai na Web e Escola 42 | Rio, combinando código, música, esportes e xadrez.",
+      "Experiência na Globo (PLT — Power Platform e Agentes de IA), formação em Engenharia de Software na 42 | Rio (C/C++), graduação na UNISUAM e certificações em IA e Full-Stack.",
     canonical: "https://my-blog-pessoal.vercel.app/about",
     preloadHero: true,
   },
   {
     url: "/portfolio",
     outFile: path.join(buildDir, "portfolio", "index.html"),
-    title: "Portfólio — 22 Projetos Reais | Felipe Pereira",
+    title: "Portfólio — Vitrine & 100+ Repositórios GitHub | Felipe Pereira",
     description:
-      "Explore os 22 projetos de desenvolvimento web de Felipe Pereira em React, TypeScript, JavaScript, HTML5 e CSS3, com código no GitHub e demos ao vivo.",
+      "Explore os projetos selecionados de Felipe Pereira e o catálogo completo sincronizado ao vivo com a API do GitHub em React, TypeScript, Python, Node.js, C e C++.",
     canonical: "https://my-blog-pessoal.vercel.app/portfolio",
     preloadHero: false,
   },

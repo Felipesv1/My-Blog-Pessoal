@@ -1,16 +1,21 @@
-# Felipe Pereira — Full-Stack Developer
+# Felipe Pereira — Desenvolvedor Full-Stack | IA Aplicada & Automação
 
-> Portfólio oficial de Felipe Pereira, desenvolvedor Full-Stack do Complexo da Maré, Bonsucesso, Rio de Janeiro (RJ). Formado pelo programa Vai na Web e estudante da Escola 42 | Rio.
+> Portfólio oficial de Felipe Pereira (Rio de Janeiro, RJ). Estagiário de Planejamento, Logística e Transporte (PLT) na Globo, formado em Engenharia de Software pela 42 | Rio (2023–2025), graduando em Tecnologia em Sistemas de Computação na UNISUAM (2024–2027) e ex-aluno do Vai na Web (2022).
 
 ## Páginas Principais
-- [Home](https://my-blog-pessoal.vercel.app/): Apresentação cinematográfica, stack técnica, projetos em destaque e redes.
-- [Sobre Mim](https://my-blog-pessoal.vercel.app/about): Trajetória desde março de 2022, Vai na Web, Escola 42 | Rio, música (contrabaixo), esportes e xadrez.
-- [Portfólio](https://my-blog-pessoal.vercel.app/portfolio): Galeria completa com 22 projetos reais em React, TypeScript, JavaScript, HTML5 e CSS3.
+- [Home](https://my-blog-pessoal.vercel.app/): Apresentação cinematográfica, 6 pilares técnicos (IA Generativa, Front-End, Back-End, Power Platform, DevOps e Fundamentos), projetos em destaque e contato.
+- [Sobre Mim](https://my-blog-pessoal.vercel.app/about): Experiência na Globo (PLT), formação na UNISUAM, 42 | Rio e Vai na Web, certificações e interesses fora do código.
+- [Portfólio](https://my-blog-pessoal.vercel.app/portfolio): Vitrine visual com 22 projetos selecionados + catálogo ao vivo integrado à API do GitHub com todos os 100+ repositórios públicos de @Felipesv1.
 
-## Tecnologias
-- HTML5, CSS3, JavaScript, TypeScript, React, C
+## Especialidades & Stack
+- **IA & Automação**: IA Generativa (GenAI), Agentes de IA, Engenharia de Prompt, OpenAI API, Integração MCP, Microsoft Copilot Studio, Power Automate.
+- **Front-End**: React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, SASS, Styled-components.
+- **Back-End & Sistemas**: Node.js, Python, SQL, C, C++, Programação Orientada a Objetos (POO).
+- **Dados & Low-Code**: Power Apps, Power BI (DAX), SharePoint, Análise de Dados.
+- **Ferramentas**: Git, GitHub, Docker, VS Code.
 
-## Links Oficiais
-- GitHub: https://github.com/Felipesv1
+## Contato & Links Oficiais
+- E-mail: fepereirasilva4@gmail.com
 - LinkedIn: https://www.linkedin.com/in/felipereira0/
+- GitHub: https://github.com/Felipesv1
 - Instagram: https://instagram.com/flipebg7

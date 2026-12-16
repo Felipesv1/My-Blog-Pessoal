@@ -78,6 +78,44 @@ export function BrandIcon({ id, size = 24 }) {
           <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
         </svg>
       );
+    case "email":
+      return (
+        <svg {...props} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2.5" />
+          <path d="m4 7 8 6 8-6" />
+        </svg>
+      );
+    case "ai":
+      return (
+        <svg {...props} stroke="#C084FC" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 3l1.7 4.7L18.5 9.5l-4.8 1.8L12 16l-1.7-4.7L5.5 9.5l4.8-1.8L12 3Z" fill="rgba(192,132,252,0.18)" />
+          <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" fill="#F5B942" stroke="#F5B942" />
+        </svg>
+      );
+    case "backend":
+      return (
+        <svg {...props} stroke="#34D399" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="4" width="18" height="6" rx="2" />
+          <rect x="3" y="14" width="18" height="6" rx="2" />
+          <circle cx="7" cy="7" r="0.8" fill="#34D399" />
+          <circle cx="7" cy="17" r="0.8" fill="#34D399" />
+        </svg>
+      );
+    case "power":
+      return (
+        <svg {...props} stroke="#F5B942" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="rgba(245,185,66,0.18)" />
+        </svg>
+      );
+    case "devops":
+      return (
+        <svg {...props} stroke="#38BDF8" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="6" cy="6" r="2.5" />
+          <circle cx="18" cy="6" r="2.5" />
+          <circle cx="12" cy="18" r="2.5" />
+          <path d="M8 7.5 11 15.5M16 7.5 13 15.5M8.5 6h7" />
+        </svg>
+      );
     default:
       return null;
   }

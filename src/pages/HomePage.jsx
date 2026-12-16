@@ -47,11 +47,11 @@ export default function HomePage() {
 
             <div className="hero-metrics">
               <div className="metric-item">
-                <span className="metric-value">22</span>
+                <span className="metric-value">100+</span>
                 <span className="metric-label">{t.hero.metricProjects}</span>
               </div>
               <div className="metric-item">
-                <span className="metric-value">06</span>
+                <span className="metric-value">{lang === "en" ? "1y 9m" : "1a 9m"}</span>
                 <span className="metric-label">{t.hero.metricTech}</span>
               </div>
               <div className="metric-item">
@@ -80,7 +80,7 @@ export default function HomePage() {
             </div>
             <div className="stage-tag">
               <span className="status-dot" aria-hidden="true" />
-              <span>FULL-STACK // 42 RIO</span>
+              <span>PLT @GLOBO // FULL-STACK &amp; IA</span>
             </div>
           </div>
         </div>
@@ -123,6 +123,15 @@ export default function HomePage() {
                 <p className="skill-detail">
                   {lang === "en" ? skill.detailEn : skill.detailPt}
                 </p>
+                {skill.items && (
+                  <div className="project-tags">
+                    {skill.items.map((tech) => (
+                      <span key={tech} className="tech-pill">
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </a>
             ))}
           </div>
@@ -181,11 +190,11 @@ export default function HomePage() {
             <div className="story-highlights">
               <div className="story-chip">
                 <div className="story-chip-icon">
-                  <UiIcon name="map-pin" size={20} />
+                  <UiIcon name="spark" size={20} />
                 </div>
                 <div>
-                  <strong>Complexo da Maré, RJ</strong>
-                  <span>Bonsucesso • Rio de Janeiro</span>
+                  <strong>{lang === "en" ? "Globo — PLT (Innovation & AI)" : "Globo — PLT (Melhoria & Inovação)"}</strong>
+                  <span>Power Apps • Automate • Power BI • Copilot Studio</span>
                 </div>
               </div>
               <div className="story-chip">
@@ -193,8 +202,8 @@ export default function HomePage() {
                   <UiIcon name="code" size={20} />
                 </div>
                 <div>
-                  <strong>Vai na Web &amp; Escola 42 | Rio</strong>
-                  <span>Full-Stack • React • TypeScript • C</span>
+                  <strong>42 | Rio &amp; UNISUAM (2027)</strong>
+                  <span>{lang === "en" ? "C/C++ Software Eng. • Computer Systems" : "Eng. de Software (C/C++) • Sistemas de Computação"}</span>
                 </div>
               </div>
               <div className="story-chip">
@@ -202,8 +211,8 @@ export default function HomePage() {
                   <HobbyIcon id="bass" size={20} />
                 </div>
                 <div>
-                  <strong>{lang === "en" ? "Music, Chess & Sports" : "Música, Xadrez & Esportes"}</strong>
-                  <span>{lang === "en" ? "Bass guitar, strategy & teamwork" : "Contrabaixo, estratégia e trabalho em equipe"}</span>
+                  <strong>{lang === "en" ? "Complexo da Maré, RJ • Music & Chess" : "Complexo da Maré, RJ • Música & Xadrez"}</strong>
+                  <span>{lang === "en" ? "Bass guitar, sports & Vai na Web alumnus" : "Contrabaixo, esportes & formado no Vai na Web"}</span>
                 </div>
               </div>
             </div>
@@ -226,27 +235,30 @@ export default function HomePage() {
           </div>
 
           <div className="networks-grid">
-            {SOCIAL_LINKS.map((net) => (
-              <a
-                key={net.id}
-                href={net.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="network-card"
-              >
-                <div className="network-top">
-                  <div className="network-icon">
-                    <BrandIcon id={net.id} size={24} />
+            {SOCIAL_LINKS.map((net) => {
+              const isMail = net.url.startsWith("mailto:");
+              return (
+                <a
+                  key={net.id}
+                  href={net.url}
+                  target={isMail ? undefined : "_blank"}
+                  rel={isMail ? undefined : "noopener noreferrer"}
+                  className="network-card"
+                >
+                  <div className="network-top">
+                    <div className="network-icon">
+                      <BrandIcon id={net.id} size={24} />
+                    </div>
+                    <UiIcon name="arrow-up-right" size={20} />
                   </div>
-                  <UiIcon name="arrow-up-right" size={20} />
-                </div>
-                <h3 className="skill-name">{net.name}</h3>
-                <span className="network-handle">{net.handle}</span>
-                <p className="skill-detail">
-                  {lang === "en" ? net.descEn : net.descPt}
-                </p>
-              </a>
-            ))}
+                  <h3 className="skill-name">{net.name}</h3>
+                  <span className="network-handle">{net.handle}</span>
+                  <p className="skill-detail">
+                    {lang === "en" ? net.descEn : net.descPt}
+                  </p>
+                </a>
+              );
+            })}
           </div>
         </div>
       </section>

@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useApp } from "../context/AppContext";
-import { HOBBIES, TIMELINE } from "../data/content";
+import { CERTIFICATIONS, HOBBIES, TIMELINE } from "../data/content";
 import { HobbyIcon, UiIcon } from "../components/Icons";
 
 export default function AboutPage() {
@@ -29,8 +29,8 @@ export default function AboutPage() {
               />
             </div>
             <div className="stage-tag">
-              <UiIcon name="map-pin" size={14} />
-              <span>MARÉ • RIO DE JANEIRO</span>
+              <UiIcon name="spark" size={14} />
+              <span>PLT @GLOBO • 42 RIO</span>
             </div>
           </div>
 
@@ -67,10 +67,33 @@ export default function AboutPage() {
 
           <div className="timeline-grid">
             {TIMELINE.map((item) => (
-              <article className="timeline-card" key={item.period}>
-                <span className="timeline-period">{item.period}</span>
+              <article className="timeline-card" key={`${item.period}-${item.org}`}>
+                <div className="timeline-top">
+                  <span className="timeline-period">{item.period}</span>
+                  <span className="tech-pill">{item.org}</span>
+                </div>
                 <h3>{lang === "en" ? item.titleEn : item.titlePt}</h3>
                 <p>{lang === "en" ? item.descEn : item.descPt}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section" data-reveal>
+        <div className="container">
+          <div className="section-head">
+            <div className="section-head-copy">
+              <span className="eyebrow">{t.about.certsEyebrow}</span>
+              <h2 className="section-title">{t.about.certsTitle}</h2>
+            </div>
+          </div>
+
+          <div className="certs-grid">
+            {CERTIFICATIONS.map((cert) => (
+              <article className="cert-card" key={cert.titleEn}>
+                <span className="skill-tag">{cert.tag}</span>
+                <h3>{lang === "en" ? cert.titleEn : cert.titlePt}</h3>
               </article>
             ))}
           </div>

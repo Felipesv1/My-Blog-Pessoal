@@ -206,18 +206,21 @@ export default function Layout({ children }) {
           </div>
 
           <div className="footer-links">
-            {SOCIAL_LINKS.map((net) => (
-              <a
-                key={net.id}
-                href={net.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-icon-link"
-                aria-label={`${net.name} (${net.handle})`}
-              >
-                <BrandIcon id={net.id} size={20} />
-              </a>
-            ))}
+            {SOCIAL_LINKS.map((net) => {
+              const isMail = net.url.startsWith("mailto:");
+              return (
+                <a
+                  key={net.id}
+                  href={net.url}
+                  target={isMail ? undefined : "_blank"}
+                  rel={isMail ? undefined : "noopener noreferrer"}
+                  className="footer-icon-link"
+                  aria-label={`${net.name} (${net.handle})`}
+                >
+                  <BrandIcon id={net.id} size={20} />
+                </a>
+              );
+            })}
           </div>
         </div>
       </footer>
