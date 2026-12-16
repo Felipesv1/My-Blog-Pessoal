@@ -3,6 +3,9 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react()],
+  ssr: {
+    noExternal: ["react-router-dom", "react-router", "@remix-run/router"],
+  },
   build: {
     outDir: isSsrBuild ? "dist-ssr" : "build",
     sourcemap: false,
