@@ -520,9 +520,9 @@ export const COPY = {
     hero: {
       eyebrow: "RIO DE JANEIRO, BR • ESTAGIÁRIO PLT @GLOBO",
       greeting: "Olá, eu sou Felipe Pereira",
-      headlineStart: "Construo sistemas",
+      headlineStart: "Sistemas",
       headlineAccent: "inteligentes",
-      headlineEnd: "e experiências cinematográficas.",
+      headlineEnd: "e web cinematográfica.",
       subtitle:
         "Desenvolvedor Full-Stack focado em IA Generativa, automação e interfaces ultrarrápidas. Estagiário de PLT na Globo, formado pela 42 | Rio e graduando em Sistemas de Computação na UNISUAM.",
       ctaPrimary: "Explorar Portfólio",
