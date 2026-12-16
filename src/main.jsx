@@ -1,4 +1,4 @@
-import React from "react";
+import React, { startTransition } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import App from "./App";
@@ -13,7 +13,9 @@ const app = (
 );
 
 if (rootEl.hasChildNodes() && rootEl.innerHTML.trim() !== "<!--app-html-->") {
-  hydrateRoot(rootEl, app);
+  startTransition(() => {
+    hydrateRoot(rootEl, app);
+  });
 } else {
   createRoot(rootEl).render(app);
 }
