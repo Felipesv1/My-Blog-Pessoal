@@ -10,9 +10,9 @@ const routes = [
   {
     url: "/",
     outFile: path.join(buildDir, "index.html"),
-    title: "Felipe Pereira — Full-Stack, IA Aplicada & Automação | PLT @Globo",
+    title: "Felipe Pereira — Front-End, IA Aplicada & Automação | PLT @Globo",
     description:
-      "Portfólio de Felipe Pereira — Desenvolvedor Full-Stack focado em IA Generativa, Automação, React, Next.js, TypeScript, Power Platform e C/C++. Estagiário de PLT na Globo, 42 | Rio e UNISUAM.",
+      "Portfólio de Felipe Pereira — Desenvolvedor Front-End focado em IA Generativa, Automação, React, Next.js, TypeScript, Power Platform e C/C++. Estagiário de PLT na Globo, 42 | Rio e UNISUAM.",
     canonical: "https://my-blog-pessoal.vercel.app/",
     preloadHero: true,
   },
@@ -21,7 +21,7 @@ const routes = [
     outFile: path.join(buildDir, "about", "index.html"),
     title: "Sobre Mim — Felipe Pereira | PLT @Globo, 42 Rio & UNISUAM",
     description:
-      "Experiência na Globo (PLT — Power Platform e Agentes de IA), formação em Engenharia de Software na 42 | Rio (C/C++), graduação na UNISUAM e certificações em IA e Full-Stack.",
+      "Experiência na Globo (PLT — Power Platform e Agentes de IA), formação em Engenharia de Software na 42 | Rio (C/C++), graduação na UNISUAM e certificações em IA e Front-End.",
     canonical: "https://my-blog-pessoal.vercel.app/about",
     preloadHero: true,
   },

@@ -80,7 +80,7 @@ export default function HomePage() {
             </div>
             <div className="stage-tag">
               <span className="status-dot" aria-hidden="true" />
-              <span>PLT @GLOBO // FULL-STACK &amp; IA</span>
+              <span>PLT @GLOBO // FRONT-END &amp; IA</span>
             </div>
           </div>
         </div>
